@@ -15,7 +15,6 @@ A high-performance machine learning regression pipeline engineered to forecast f
 
 ## 📁 Repository Structure
 * `scripts/train_xgboost.py`: Automated pipeline handler executing character sanitizations, multi-frequency mean temporal downsampling, feature isolation, and model training.
-* `scripts/app_mining.py`: Interactive user dashboard allowing engineers to modify physical telemetry dials and watch predictive outputs render on screen.
 
 ## ⚙️ Data Engineering Highlights
 1. **String Token Sanitization:** Automatically translates European comma decimal indicators and quote-wrapped telemetry values into operational floats.
